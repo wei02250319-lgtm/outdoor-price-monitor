@@ -10,7 +10,7 @@
     "name": "Arcteryx Atom Insulated Hoody",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "REI",
-    "last_checked": 1792614086,
+    "last_checked": 1797384861,
     "invalid_count": 0
   },
   {
@@ -31,7 +31,7 @@
     "name": "Arcteryx Gamma Mx Hoody",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "REI",
-    "last_checked": 1792614035,
+    "last_checked": 1797384804,
     "invalid_count": 0
   },
   {
@@ -262,7 +262,7 @@
     "name": "Arcteryx Gamma Jacket",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "REI",
-    "last_checked": 1792614047,
+    "last_checked": 1797384818,
     "invalid_count": 0
   },
   {
@@ -1319,7 +1319,7 @@
     "name": "Patagonia R2 Techface Jacket",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "REI",
-    "last_checked": 1792614074,
+    "last_checked": 1797384849,
     "invalid_count": 0
   },
   {
@@ -2467,6 +2467,489 @@
     "name": "The North Face Gtx Hex Jacket",
     "url": "https://www.rei.com/product/249976/the-north-face-gtx-hex-jacket-mens",
     "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Arcteryx Serratus Pants",
+    "url": "https://www.rei.com/product/C17875/arcteryx-serratus-pants-mens",
+    "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Arcteryx Sabre Jacket",
+    "url": "https://www.rei.com/product/C06671/arcteryx-sabre-jacket-mens",
+    "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Gamma Lightweight Hoody 0606",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/gamma-lightweight-hoody-0606",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Sl Jacket 0553",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/beta-sl-jacket-0553",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Gamma Mx Hoody 8485",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/gamma-mx-hoody-8485",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Atom Sl Hoody 9560",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/atom-sl-hoody-9560",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Kragg Cotton Pant 9530",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/kragg-cotton-pant-9530",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Ossa Stowhood Jacket 0285",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/ossa-stowhood-jacket-0285",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Atom Hoody 9556",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/atom-hoody-9556",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Jacket 0868",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/beta-jacket-0868",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sabre Pant 8928",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/sabre-pant-8928",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Alpha Sv Jacket 9899",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/alpha-sv-jacket-9899",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Ar Jacket 9906",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/beta-ar-jacket-9906",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sabre Bib Pant 8924",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/sabre-bib-pant-8924",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Voronoi Pant",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/voronoi-pant",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Voronoi Wool Jacket 1088",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/voronoi-wool-jacket-1088",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Spere Insulated Jacket 9110",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/spere-insulated-jacket-9110",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sorin Down Parka 9945",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/sorin-down-parka-9945",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Ossa 1 2 Zip Hoody 0275",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/ossa-1-2-zip-hoody-0275",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Cerium Sv Hoody 0555",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/cerium-sv-hoody-0555",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Jacket 0511",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/beta-jacket-0511",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Sv Jacket 0283",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/beta-sv-jacket-0283",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Spere Pant 9123",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/spere-pant-9123",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Norvan Windshell Hoody 0354",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/norvan-windshell-hoody-0354",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Serratus Hoody 0941",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/serratus-hoody-0941",
+    "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Gamma Lightweight Hoody 0606",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/gamma-lightweight-hoody-0606",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Gamma Mx Hoody 8485",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/gamma-mx-hoody-8485",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Squamish Hoody 0276",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/squamish-hoody-0276",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Ossa Stowhood Jacket 0285",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/ossa-stowhood-jacket-0285",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Rhoam Pant 9534",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/rhoam-pant-9534",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Ossa 1 2 Zip Hoody 0275",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/ossa-1-2-zip-hoody-0275",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Kragg Cotton Pant 9530",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/kragg-cotton-pant-9530",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Ar Jacket 9906",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/beta-ar-jacket-9906",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Jacket 0868",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/beta-jacket-0868",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Sv Jacket 0283",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/beta-sv-jacket-0283",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Atom Hoody 9556",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/atom-hoody-9556",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Spere Pant 9123",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/spere-pant-9123",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Alpha Sv Jacket 9989",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/alpha-sv-jacket-9989",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sorin Down Parka 9945",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/sorin-down-parka-9945",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Rhoam Hybrid Jacket 9572",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/rhoam-hybrid-jacket-9572",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Serratus Hoody 0941",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/serratus-hoody-0941",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Beta Sl Jacket 0553",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/beta-sl-jacket-0553",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sabre Bib Pant 8924",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/sabre-bib-pant-8924",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sabre Jacket 0536",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/sabre-jacket-0536",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Voronoi Pant",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/voronoi-pant",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Sabre Relaxed Pant 9157",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/sabre-relaxed-pant-9157",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Spere Insulated Jacket 9110",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/spere-insulated-jacket-9110",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Voronoi Wool Jacket 1088",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/voronoi-wool-jacket-1088",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Gamma Lightweight Jacket 0609",
+    "url": "https://outlet.arcteryx.com/ca/en/shop/mens/gamma-lightweight-jacket-0609",
+    "source": "Arc'teryx Canada Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "84675",
+    "url": "https://www.patagonia.com/product/mens-down-sweater-insulated-jacket/84675.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "84213",
+    "url": "https://www.patagonia.com/product/mens-nano-puff-insulated-jacket/84213.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "31626",
+    "url": "https://www.patagonia.com/product/mens-powder-town-ski-snowboard-jacket/31626.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "30355",
+    "url": "https://www.patagonia.com/product/mens-insulated-snowfarer-jacket/30355.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "29971",
+    "url": "https://www.patagonia.com/product/mens-stormstride-ski-snowboard-shell-jacket/29971.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "31855",
+    "url": "https://www.patagonia.com/product/mens-insulated-storm-shift-ski-snowboard-pants/31855.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "31830",
+    "url": "https://www.patagonia.com/product/mens-insulated-storm-shift-ski-snowboard-jacket/31830.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "24142",
+    "url": "https://www.patagonia.com/product/mens-houdini-windbreaker-jacket/24142.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "82157",
+    "url": "https://www.patagonia.com/product/mens-r1-fleece-pants/82157.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "83180",
+    "url": "https://www.patagonia.com/product/mens-alpine-guide-pants-regular/83180.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "85140",
+    "url": "https://www.patagonia.com/product/mens-boulder-fork-waterproof-rain-jacket/85140.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "25030",
+    "url": "https://www.patagonia.com/product/mens-dirt-roamer-storm-mountain-bike-pants/25030.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "27892",
+    "url": "https://www.patagonia.com/product/hose-down-slicker-jacket-waterproof/27892.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "21045",
+    "url": "https://www.patagonia.com/product/mens-sisar-down-jacket/21045.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "31626",
+    "url": "https://www.patagonia.ca/product/mens-powder-town-ski-snowboard-jacket/31626.html",
+    "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "20850",
+    "url": "https://www.patagonia.ca/product/mens-outdoor-everyday-rain-jacket/20850.html",
+    "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "31855",
+    "url": "https://www.patagonia.ca/product/mens-insulated-storm-shift-ski-snowboard-pants/31855.html",
+    "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "22921",
+    "url": "https://www.patagonia.ca/product/mens-reclaimed-fleece-jacket/22921.html",
+    "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "25030",
+    "url": "https://www.patagonia.ca/product/mens-dirt-roamer-storm-mountain-bike-pants/25030.html",
+    "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "27892",
+    "url": "https://www.patagonia.ca/product/hose-down-slicker-jacket-waterproof/27892.html",
+    "source": "Patagonia Canada",
     "last_checked": 0,
     "invalid_count": 0
   }
