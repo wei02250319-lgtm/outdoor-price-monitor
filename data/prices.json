@@ -1,6 +1,6 @@
 {
   "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens": {
-    "name": "Arc'teryx Gamma MX Hoody - Men's | REI Co-op",
+    "name": "Best Use",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "",
     "currency": "USD",
@@ -10,7 +10,7 @@
     "cny_price": 2684.72,
     "image_url": "https://www.rei.com/media/6eca453d-48f4-413f-95ed-bb9b8b0ec7b8",
     "variants": [],
-    "updated_at": 1797473173,
+    "updated_at": 1797497191,
     "price_source": "validated"
   },
   "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens": {
@@ -24,7 +24,7 @@
     "cny_price": 1879.3,
     "image_url": "https://www.rei.com/media/eaa2ffba-222b-4d6f-86a3-591310644a75",
     "variants": [],
-    "updated_at": 1797473184,
+    "updated_at": 1797497203,
     "price_source": "validated"
   },
   "https://www.rei.com/product/242853/arcteryx-gamma-pants-mens": {
@@ -38,7 +38,7 @@
     "cny_price": 1342.36,
     "image_url": "https://www.rei.com/media/4d33a0af-f0c0-479f-9743-1eec555ee069",
     "variants": [],
-    "updated_at": 1797473195,
+    "updated_at": 1797497215,
     "price_source": "validated"
   },
   "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens": {
@@ -93,11 +93,11 @@
         "inventory": null
       }
     ],
-    "updated_at": 1797473206,
+    "updated_at": 1797497226,
     "price_source": "validated"
   },
   "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens": {
-    "name": "Arc'teryx Atom Insulated Hoody - Men's | REI Co-op",
+    "name": "Best Use",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "",
     "currency": "USD",
@@ -107,7 +107,7 @@
     "cny_price": 2013.54,
     "image_url": "https://www.rei.com/media/42a86da6-6669-4313-bc50-8e2ea340fed5",
     "variants": [],
-    "updated_at": 1797473218,
+    "updated_at": 1797497238,
     "price_source": "validated"
   },
   "https://www.rei.com/product/235112/arcteryx-beta-sl-jacket-mens": {
