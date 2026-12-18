@@ -10,7 +10,7 @@
     "name": "Arcteryx Atom Insulated Hoody",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "REI",
-    "last_checked": 1797551379,
+    "last_checked": 1797566680,
     "invalid_count": 0
   },
   {
@@ -31,7 +31,7 @@
     "name": "Arcteryx Gamma Mx Hoody",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "REI",
-    "last_checked": 1797551333,
+    "last_checked": 1797566620,
     "invalid_count": 0
   },
   {
@@ -262,7 +262,7 @@
     "name": "Arcteryx Gamma Jacket",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "REI",
-    "last_checked": 1797551344,
+    "last_checked": 1797566635,
     "invalid_count": 0
   },
   {
@@ -1319,7 +1319,7 @@
     "name": "Patagonia R2 Techface Jacket",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "REI",
-    "last_checked": 1797551367,
+    "last_checked": 1797566667,
     "invalid_count": 0
   },
   {
@@ -2950,6 +2950,27 @@
     "name": "27892",
     "url": "https://www.patagonia.ca/product/hose-down-slicker-jacket-waterproof/27892.html",
     "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Arcteryx Sidewinder Jacket",
+    "url": "https://www.rei.com/product/C06672/arcteryx-sidewinder-jacket-mens",
+    "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Arcteryx Emblem Fleece Full Zip Hoody",
+    "url": "https://www.rei.com/product/250407/arcteryx-emblem-fleece-full-zip-hoody-mens",
+    "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Rhoam Hybrid Jacket 9572",
+    "url": "https://outlet.arcteryx.com/us/zh/shop/mens/rhoam-hybrid-jacket-9572",
+    "source": "Arc'teryx US Outlet",
     "last_checked": 0,
     "invalid_count": 0
   }
