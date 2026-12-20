@@ -10,7 +10,7 @@
     "name": "Arcteryx Atom Insulated Hoody",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "REI",
-    "last_checked": 1797732659,
+    "last_checked": 1797755955,
     "invalid_count": 0
   },
   {
@@ -31,7 +31,7 @@
     "name": "Arcteryx Gamma Mx Hoody",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "REI",
-    "last_checked": 1797732612,
+    "last_checked": 1797755900,
     "invalid_count": 0
   },
   {
@@ -262,7 +262,7 @@
     "name": "Arcteryx Gamma Jacket",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "REI",
-    "last_checked": 1797732623,
+    "last_checked": 1797755914,
     "invalid_count": 0
   },
   {
@@ -1319,7 +1319,7 @@
     "name": "Patagonia R2 Techface Jacket",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "REI",
-    "last_checked": 1797732647,
+    "last_checked": 1797755942,
     "invalid_count": 0
   },
   {
@@ -2971,6 +2971,13 @@
     "name": "Rhoam Hybrid Jacket 9572",
     "url": "https://outlet.arcteryx.com/us/zh/shop/mens/rhoam-hybrid-jacket-9572",
     "source": "Arc'teryx US Outlet",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Arcteryx Covert Pullover Hoody",
+    "url": "https://www.rei.com/product/C06737/arcteryx-covert-pullover-hoody-mens",
+    "source": "REI",
     "last_checked": 0,
     "invalid_count": 0
   }
