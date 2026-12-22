@@ -1,6 +1,6 @@
 {
   "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens": {
-    "name": "Arc'teryx Gamma MX Hoody - Men's | REI Co-op",
+    "name": "Best Use",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "",
     "currency": "USD",
@@ -10,7 +10,7 @@
     "cny_price": 2681.68,
     "image_url": "https://www.rei.com/media/6eca453d-48f4-413f-95ed-bb9b8b0ec7b8",
     "variants": [],
-    "updated_at": 1797901117,
+    "updated_at": 1797924214,
     "price_source": "validated"
   },
   "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens": {
@@ -24,11 +24,11 @@
     "cny_price": 1877.18,
     "image_url": "https://www.rei.com/media/eaa2ffba-222b-4d6f-86a3-591310644a75",
     "variants": [],
-    "updated_at": 1797901128,
+    "updated_at": 1797924225,
     "price_source": "validated"
   },
   "https://www.rei.com/product/242853/arcteryx-gamma-pants-mens": {
-    "name": "Best Use",
+    "name": "Arc'teryx Gamma Pants - Men's | REI Co-op",
     "url": "https://www.rei.com/product/242853/arcteryx-gamma-pants-mens",
     "source": "",
     "currency": "USD",
@@ -38,11 +38,11 @@
     "cny_price": 1340.84,
     "image_url": "https://www.rei.com/media/4d33a0af-f0c0-479f-9743-1eec555ee069",
     "variants": [],
-    "updated_at": 1797901140,
+    "updated_at": 1797924237,
     "price_source": "validated"
   },
   "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens": {
-    "name": "Patagonia",
+    "name": "Patagonia Men's Fleece Jackets | REI Co-op",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "",
     "currency": "USD",
@@ -93,7 +93,7 @@
         "inventory": null
       }
     ],
-    "updated_at": 1797901152,
+    "updated_at": 1797924249,
     "price_source": "validated"
   },
   "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens": {
@@ -107,7 +107,7 @@
     "cny_price": 2011.26,
     "image_url": "https://www.rei.com/media/42a86da6-6669-4313-bc50-8e2ea340fed5",
     "variants": [],
-    "updated_at": 1797901164,
+    "updated_at": 1797924262,
     "price_source": "validated"
   },
   "https://www.rei.com/product/235112/arcteryx-beta-sl-jacket-mens": {
