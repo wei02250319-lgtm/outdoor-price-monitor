@@ -10,11 +10,11 @@
     "cny_price": 2681.68,
     "image_url": "https://www.rei.com/media/6eca453d-48f4-413f-95ed-bb9b8b0ec7b8",
     "variants": [],
-    "updated_at": 1797924214,
+    "updated_at": 1797952637,
     "price_source": "validated"
   },
   "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens": {
-    "name": "Best Use",
+    "name": "Arc'teryx Gamma Jacket - Men's | REI Co-op",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "",
     "currency": "USD",
@@ -24,7 +24,7 @@
     "cny_price": 1877.18,
     "image_url": "https://www.rei.com/media/eaa2ffba-222b-4d6f-86a3-591310644a75",
     "variants": [],
-    "updated_at": 1797924225,
+    "updated_at": 1797952651,
     "price_source": "validated"
   },
   "https://www.rei.com/product/242853/arcteryx-gamma-pants-mens": {
@@ -38,7 +38,7 @@
     "cny_price": 1340.84,
     "image_url": "https://www.rei.com/media/4d33a0af-f0c0-479f-9743-1eec555ee069",
     "variants": [],
-    "updated_at": 1797924237,
+    "updated_at": 1797952663,
     "price_source": "validated"
   },
   "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens": {
@@ -50,50 +50,50 @@
     "original_price": 499.99,
     "discount": 66.2,
     "cny_price": 1133.01,
-    "image_url": "https://www.rei.com/media/90ab7471-842a-4953-bd57-9d19082523e6.jpg",
+    "image_url": "https://www.rei.com/media/9aa452e0-9326-4eac-a1d4-dcda9393684e.jpg",
     "variants": [
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "S",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "XS",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "M",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "L",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "XL",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "3XL",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "XXL",
         "inventory": null
       },
       {
-        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=BLACK\"",
+        "color": "swatch=\"/product/154144/patagonia-better-sweater-fleece-jacket-mens?color=NEW%25",
         "size": "XXXL",
         "inventory": null
       }
     ],
-    "updated_at": 1797924249,
+    "updated_at": 1797952687,
     "price_source": "validated"
   },
   "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens": {
@@ -107,7 +107,7 @@
     "cny_price": 2011.26,
     "image_url": "https://www.rei.com/media/42a86da6-6669-4313-bc50-8e2ea340fed5",
     "variants": [],
-    "updated_at": 1797924262,
+    "updated_at": 1797952699,
     "price_source": "validated"
   },
   "https://www.rei.com/product/235112/arcteryx-beta-sl-jacket-mens": {
