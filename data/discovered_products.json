@@ -10,7 +10,7 @@
     "name": "Arcteryx Atom Insulated Hoody",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "REI",
-    "last_checked": 1798127763,
+    "last_checked": 1798146364,
     "invalid_count": 0
   },
   {
@@ -31,7 +31,7 @@
     "name": "Arcteryx Gamma Mx Hoody",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "REI",
-    "last_checked": 1798127706,
+    "last_checked": 1798146313,
     "invalid_count": 0
   },
   {
@@ -262,7 +262,7 @@
     "name": "Arcteryx Gamma Jacket",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "REI",
-    "last_checked": 1798127721,
+    "last_checked": 1798146324,
     "invalid_count": 0
   },
   {
@@ -1319,7 +1319,7 @@
     "name": "Patagonia R2 Techface Jacket",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "REI",
-    "last_checked": 1798127751,
+    "last_checked": 1798146351,
     "invalid_count": 0
   },
   {
@@ -3013,6 +3013,20 @@
     "name": "29957",
     "url": "https://www.patagonia.ca/product/mens-ridge-stride-pants/29957.html",
     "source": "Patagonia Canada",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "Patagonia Transit 5 Pocket Pants",
+    "url": "https://www.rei.com/product/C01126/patagonia-transit-5-pocket-pants-mens",
+    "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "The North Face Beta Heavy Cargo Pants",
+    "url": "https://www.rei.com/product/C07982/the-north-face-beta-heavy-cargo-pants-mens",
+    "source": "REI",
     "last_checked": 0,
     "invalid_count": 0
   }
