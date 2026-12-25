@@ -10,7 +10,7 @@
     "cny_price": 2671.64,
     "image_url": "https://www.rei.com/media/6eca453d-48f4-413f-95ed-bb9b8b0ec7b8",
     "variants": [],
-    "updated_at": 1798146313,
+    "updated_at": 1798162514,
     "price_source": "validated"
   },
   "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens": {
@@ -24,11 +24,11 @@
     "cny_price": 1870.15,
     "image_url": "https://www.rei.com/media/eaa2ffba-222b-4d6f-86a3-591310644a75",
     "variants": [],
-    "updated_at": 1798146324,
+    "updated_at": 1798162525,
     "price_source": "validated"
   },
   "https://www.rei.com/product/242853/arcteryx-gamma-pants-mens": {
-    "name": "Best Use",
+    "name": "Arc'teryx Gamma Pants - Men's | REI Co-op",
     "url": "https://www.rei.com/product/242853/arcteryx-gamma-pants-mens",
     "source": "",
     "currency": "USD",
@@ -38,7 +38,7 @@
     "cny_price": 1335.82,
     "image_url": "https://www.rei.com/media/4d33a0af-f0c0-479f-9743-1eec555ee069",
     "variants": [],
-    "updated_at": 1798146339,
+    "updated_at": 1798162537,
     "price_source": "validated"
   },
   "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens": {
@@ -93,11 +93,11 @@
         "inventory": null
       }
     ],
-    "updated_at": 1798146351,
+    "updated_at": 1798162548,
     "price_source": "validated"
   },
   "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens": {
-    "name": "Arc'teryx Atom Insulated Hoody - Men's | REI Co-op",
+    "name": "Best Use",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "",
     "currency": "USD",
@@ -107,7 +107,7 @@
     "cny_price": 2003.73,
     "image_url": "https://www.rei.com/media/42a86da6-6669-4313-bc50-8e2ea340fed5",
     "variants": [],
-    "updated_at": 1798146364,
+    "updated_at": 1798162560,
     "price_source": "validated"
   },
   "https://www.rei.com/product/235112/arcteryx-beta-sl-jacket-mens": {
