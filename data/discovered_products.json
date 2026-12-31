@@ -10,7 +10,7 @@
     "name": "Arcteryx Atom Insulated Hoody",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "REI",
-    "last_checked": 1798677514,
+    "last_checked": 1798703265,
     "invalid_count": 0
   },
   {
@@ -31,7 +31,7 @@
     "name": "Arcteryx Gamma Mx Hoody",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "REI",
-    "last_checked": 1798677467,
+    "last_checked": 1798703211,
     "invalid_count": 0
   },
   {
@@ -262,7 +262,7 @@
     "name": "Arcteryx Gamma Jacket",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "REI",
-    "last_checked": 1798677478,
+    "last_checked": 1798703224,
     "invalid_count": 0
   },
   {
@@ -1319,7 +1319,7 @@
     "name": "Patagonia R2 Techface Jacket",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "REI",
-    "last_checked": 1798677502,
+    "last_checked": 1798703254,
     "invalid_count": 0
   },
   {
@@ -3027,6 +3027,34 @@
     "name": "The North Face Beta Heavy Cargo Pants",
     "url": "https://www.rei.com/product/C07982/the-north-face-beta-heavy-cargo-pants-mens",
     "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "29845",
+    "url": "https://www.patagonia.com/product/mens-untracked-ski-snowboard-pants/29845.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "83217",
+    "url": "https://www.patagonia.com/product/mens-triolet-alpine-pants/83217.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "20320",
+    "url": "https://www.patagonia.com/product/mens-windsweep-lightweight-windbreaker-jacket/20320.html",
+    "source": "Patagonia US",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "21151",
+    "url": "https://www.patagonia.com/product/mens-terravia-peak-trail-pants-regular/21151.html",
+    "source": "Patagonia US",
     "last_checked": 0,
     "invalid_count": 0
   }
