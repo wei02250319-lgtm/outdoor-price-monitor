@@ -10,7 +10,7 @@
     "name": "Arcteryx Atom Insulated Hoody",
     "url": "https://www.rei.com/product/243175/arcteryx-atom-insulated-hoody-mens",
     "source": "REI",
-    "last_checked": 1798868183,
+    "last_checked": 1798895378,
     "invalid_count": 0
   },
   {
@@ -31,7 +31,7 @@
     "name": "Arcteryx Gamma Mx Hoody",
     "url": "https://www.rei.com/product/235146/arcteryx-gamma-mx-hoody-mens",
     "source": "REI",
-    "last_checked": 1798868137,
+    "last_checked": 1798895319,
     "invalid_count": 0
   },
   {
@@ -262,7 +262,7 @@
     "name": "Arcteryx Gamma Jacket",
     "url": "https://www.rei.com/product/C01007/arcteryx-gamma-jacket-mens",
     "source": "REI",
-    "last_checked": 1798868148,
+    "last_checked": 1798895340,
     "invalid_count": 0
   },
   {
@@ -850,14 +850,14 @@
     "name": "85430",
     "url": "https://www.patagonia.com/product/mens-granite-crest-waterproof-rain-pants/85430.html",
     "source": "Patagonia US",
-    "last_checked": 0,
+    "last_checked": 1798895402,
     "invalid_count": 0
   },
   {
     "name": "56215",
     "url": "https://www.patagonia.com/product/mens-iron-forge-5-pocket-work-pants-short/56215.html",
     "source": "Patagonia US",
-    "last_checked": 0,
+    "last_checked": 1798895420,
     "invalid_count": 0
   },
   {
@@ -1319,7 +1319,7 @@
     "name": "Patagonia R2 Techface Jacket",
     "url": "https://www.rei.com/product/222148/patagonia-r2-techface-jacket-mens",
     "source": "REI",
-    "last_checked": 1798868171,
+    "last_checked": 1798895366,
     "invalid_count": 0
   },
   {
@@ -3062,6 +3062,13 @@
     "name": "Patagonia Alpine Guide Pants",
     "url": "https://www.rei.com/product/C18453/patagonia-alpine-guide-pants-mens",
     "source": "REI",
+    "last_checked": 0,
+    "invalid_count": 0
+  },
+  {
+    "name": "31171",
+    "url": "https://www.patagonia.com/product/mens-insulated-powder-town-ski-snowboard-pants-regular/31171.html",
+    "source": "Patagonia US",
     "last_checked": 0,
     "invalid_count": 0
   }
